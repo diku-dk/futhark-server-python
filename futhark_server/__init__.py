@@ -127,7 +127,7 @@ class Server:
     def cmd_fields(self, type):
         return self.cmd('fields', type)
 
-    def cmd_new(self, v, type, fields):
+    def cmd_new_record(self, v, type, fields):
         todo
 
     def cmd_project(self, newname, name, field):
